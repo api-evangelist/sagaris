@@ -72,14 +72,27 @@ SAGARIS is an agentic revenue operating system for B2B sales teams — CRM, dial
 
 Everything profiled for SAGARIS is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sagaris/](https://apis.io/providers/sagaris/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (9)
 
-- [SAGARIS REST API](https://apis.io/apis/sagaris/sagaris-rest-api/) — REST API for the SAGARIS Agentic Revenue OS, including the Company Brain context endpoints. Bearer/workspace-key authentication. Formal reference, SDKs, and…
 - [SAGARIS MCP Server](https://apis.io/apis/sagaris/sagaris-mcp-server/) — Read-only MCP server over Streamable HTTP (stateless JSON mode), workspace-key bearer auth, exposing 5 GET-derived tools (list_contacts, list_sequences,…
+- [SAGARIS Activities API](https://apis.io/apis/sagaris/sagaris-activities-api/) — Log manual activities on a contact.
+- [SAGARIS Calls API](https://apis.io/apis/sagaris/sagaris-calls-api/) — Read calls, including those the AI receptionist answered, with transcripts.
+- [SAGARIS Contacts API](https://apis.io/apis/sagaris/sagaris-contacts-api/) — Create, update, tag, and list contacts.
+- [SAGARIS Deals API](https://apis.io/apis/sagaris/sagaris-deals-api/) — Create opportunities for workspace contacts.
+- [SAGARIS Sequences API](https://apis.io/apis/sagaris/sagaris-sequences-api/) — List sequences and enroll contacts.
+- [SAGARIS Social checklist API](https://apis.io/apis/sagaris/sagaris-social-checklist-api/) — Read the Social checklist and what is due, and hand an item's output to a person for approval. Nothing here publishes or sends.
+- [SAGARIS Suppression API](https://apis.io/apis/sagaris/sagaris-suppression-api/) — Add emails to the workspace suppression list.
+- [SAGARIS Linked In API](https://apis.io/apis/sagaris/sagaris-linked-in-api/) — The Linked In API from SAGARIS — 1 operation(s) for linked in.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Sagaris Webhooks](https://apis.io/asyncapis/sagaris/sagaris-webhooks/)
 
 #### MCP servers (2)
 
@@ -88,13 +101,75 @@ Model Context Protocol servers that expose the API to agents.
 - [mcp](https://apis.io/servers/sagaris/mcp/)
 - [mcp](https://apis.io/servers/sagaris/mcp-2/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SAGARIS Agentic Access](https://apis.io/agentic-access/sagaris/sagaris-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Call](https://apis.io/schemas/sagaris/sagaris-call/)
+- [CallDetail](https://apis.io/schemas/sagaris/sagaris-call-detail/)
+- [Contact](https://apis.io/schemas/sagaris/sagaris-contact/)
+- [SocialChecklistItem](https://apis.io/schemas/sagaris/sagaris-social-checklist-item/)
+- [SocialChecklistItemContext](https://apis.io/schemas/sagaris/sagaris-social-checklist-item-context/)
+- [SocialChecklistListMeta](https://apis.io/schemas/sagaris/sagaris-social-checklist-list-meta/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sagaris Context](https://apis.io/jsonld/sagaris/sagaris-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [SAGARIS Openapi Overlay](https://apis.io/overlays/sagaris/sagaris-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SAGARIS API Rules](https://apis.io/rules/sagaris/sagaris-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SAGARIS Authentication](https://apis.io/security/sagaris/sagaris-authentication/)
+- [SAGARIS Domain Security](https://apis.io/security/sagaris/sagaris-domain-security/)
+- [SAGARIS Trust Center](https://apis.io/security/sagaris/sagaris-trust-center/)
+- [SAGARIS Vulnerability Disclosure](https://apis.io/security/sagaris/sagaris-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SAGARIS Plans Pricing](https://apis.io/plans/sagaris/sagaris-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [SAGARIS Rate Limits](https://apis.io/rate-limits/sagaris/sagaris-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.sagaris.ai/)
 - [Documentation](https://www.sagaris.ai/docs)
+- [Getting started](https://www.sagaris.ai/docs/quickstart)
+- [Pricing](https://www.sagaris.ai/pricing)
 - [Blog](https://www.sagaris.ai/blog)
+- [Security](https://www.sagaris.ai/trust)
+- [Compliance](https://www.sagaris.ai/trust)
+- [Terms of service](https://www.sagaris.ai/terms)
+- [Privacy policy](https://www.sagaris.ai/privacy)
 
 ## API Evangelist rating
 
